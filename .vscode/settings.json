@@ -1,0 +1,6 @@
+{
+    // PlatformIO regenerates c_cpp_properties.json without an intelliSenseMode,
+    // so IntelliSense falls back to macOS clang and defines __APPLE__, which makes
+    // ESP-IDF's esp_attr.h try to include <mach-o/getsect.h>.
+    "C_Cpp.default.intelliSenseMode": "gcc-x86"
+}

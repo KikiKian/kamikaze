@@ -1,6 +1,4 @@
-#include <Arduino.h>
-#include <ESP32Servo.h>
-#include <config.h>
+#include "servo_control.h"
 
 Servo left;
 Servo right;
@@ -20,8 +18,3 @@ void set_right_degree(double degree) {
   right.write(degree);
 }
 
-void loop() {
-  set_left_degree(90);
-  set_right_degree(90);
-  delay(config.delay_speed);
-}
